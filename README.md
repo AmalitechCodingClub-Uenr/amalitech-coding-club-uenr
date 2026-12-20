@@ -1,12 +1,13 @@
 # AmaliTech Coding Club (ACC) — UENR Chapter
 
-Welcome to the official GitHub home of the **AmaliTech Coding Club (ACC), University of Energy and Natural Resources (UENR) Chapter**.
+Welcome to the official GitHub home of the **AmaliTech Coding Club (ACC), University of Energy and Natural Resources (UENR)**.
 
-This repository is the chapter's shared space for club information, collaborative software projects, contribution guidelines, and learning resources.
+This repository is the shared space for club information, collaborative software projects, contribution guidelines, and learning resources.
 
 ## About ACC UENR
 
 ACC UENR is a student coding community focused on practical software development, peer learning, mentorship, and collaboration. We create opportunities for students at different experience levels to learn together, practise their skills, and build useful software.
+## Sponsored by AMALITECH GHANA.
 
 ## What we do
 
