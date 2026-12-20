@@ -1,0 +1,49 @@
+name: Project idea
+description: Propose a software project for the ACC UENR community
+title: "[Project idea]: "
+labels: ["project-idea"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form to suggest a project. A proposal is not automatically approved or considered active.
+  - type: input
+    id: project-name
+    attributes:
+      label: Project name
+      placeholder: A short, descriptive name
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem to solve
+      description: Who experiences this problem, and why does it matter?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: What would the project build or provide?
+    validations:
+      required: true
+  - type: textarea
+    id: features
+    attributes:
+      label: Possible first features
+      description: List a few realistic features for an initial version.
+    validations:
+      required: true
+  - type: input
+    id: technologies
+    attributes:
+      label: Suggested technologies
+      description: Optional. The team can discuss the technology choices.
+  - type: input
+    id: proposer
+    attributes:
+      label: Proposer or potential maintainer
+      description: Your GitHub username or preferred contact.
+    validations:
+      required: true
