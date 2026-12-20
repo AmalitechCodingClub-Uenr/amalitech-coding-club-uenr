@@ -53,7 +53,7 @@ External programmes, internships, and jobs have their own organisers, applicatio
 | [Opportunities](docs/opportunities.md) | Guidance on checking external opportunities |
 | [Projects](projects/README.md) | Member-led projects and project proposals |
 | [Learning resources](learning-resources/README.md) | Curated learning materials |
-| [Contributing](CONTRIBUTING.md) | How to contribute to this repository |
+| [Contributing](CONTRIBUTING.md) | How projects are approved, how members join them, and how to contribute |
 | [Code of conduct](CODE_OF_CONDUCT.md) | Community expectations |
 
 ## Join and contact us
