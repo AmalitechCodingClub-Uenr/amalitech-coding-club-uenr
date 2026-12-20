@@ -2,11 +2,11 @@
 
 Welcome to the official GitHub home of the **AmaliTech Coding Club (ACC), University of Energy and Natural Resources (UENR) Chapter**.
 
-This repository brings together chapter information, collaborative projects, contribution guidelines, and learning resources for members and the wider developer community.
+This repository is the chapter's shared space for club information, collaborative software projects, contribution guidelines, and learning resources.
 
-## About the chapter
+## About ACC UENR
 
-ACC UENR is a student coding community focused on practical software development, peer learning, mentorship, and collaborative projects. Members can learn together, build projects, share knowledge, and grow their technical and professional skills.
+ACC UENR is a student coding community focused on practical software development, peer learning, mentorship, and collaboration. We create opportunities for students at different experience levels to learn together, practise their skills, and build useful software.
 
 ## What we do
 
@@ -15,7 +15,8 @@ ACC UENR is a student coding community focused on practical software development
 - Beginner and fresher training
 - Collaborative software projects
 - Peer learning and mentorship
-- Technical workshops, seminars, hackathons, and coding competitions
+- Technical workshops and seminars
+- Hackathons and coding competitions
 
 ## Weekly meetings
 
@@ -27,35 +28,40 @@ ACC UENR is a student coding community focused on practical software development
 
 **Physical meeting location:** Applab.
 
-Meetings may be held online or physically depending on the campus situation. Check the chapter's WhatsApp community for current arrangements and announcements.
+Meetings may be held online or physically depending on the campus situation. Check the chapter's WhatsApp community for the latest meeting format and announcements.
 
 ## What members gain
 
 - Practical coding experience
-- Opportunities to collaborate on projects
+- Project collaboration and teamwork
 - Peer mentorship and support
 - Git and GitHub experience
-- Access to technical learning materials
+- Technical learning materials
 - Awareness of career, internship, and industry opportunities
 - Professional development and networking
 
-Participation in the club does not guarantee admission to external programmes, internships, or jobs. External opportunities have their own application and eligibility requirements.
+External programmes, internships, and jobs have their own organisers, application processes, and eligibility requirements. Participation in ACC UENR does not guarantee selection or placement.
 
-## Explore this repository
+## Explore the repository
 
-- [About the club](docs/about-the-club.md)
-- [Meeting schedule](docs/meeting-schedule.md)
-- [Membership](docs/membership.md)
-- [Projects](projects/README.md)
-- [Learning resources](learning-resources/README.md)
-- [Contributing](CONTRIBUTING.md)
-- [Code of conduct](CODE_OF_CONDUCT.md)
+| Section | What you'll find |
+|---|---|
+| [About the club](docs/about-the-club.md) | Chapter overview, activities, and leadership |
+| [Meeting schedule](docs/meeting-schedule.md) | Weekly tracks and meeting arrangements |
+| [Membership](docs/membership.md) | How to get involved |
+| [Opportunities](docs/opportunities.md) | Guidance on checking external opportunities |
+| [Projects](projects/README.md) | Member-led projects and project proposals |
+| [Learning resources](learning-resources/README.md) | Curated learning materials |
+| [Contributing](CONTRIBUTING.md) | How to contribute to this repository |
+| [Code of conduct](CODE_OF_CONDUCT.md) | Community expectations |
 
 ## Join and contact us
 
 - **Email:** [acc.uenr@gmail.com](mailto:acc.uenr@gmail.com)
 - **WhatsApp community:** [Join ACC UENR](https://chat.whatsapp.com/Gtds1TJPdZr8vALLzBBrL3)
-- **Meeting location:** Applab, UENR
+- **Physical meeting location:** Applab, UENR
+
+Follow the WhatsApp community for current announcements, session updates, and online meeting details.
 
 ## Chapter leadership
 
@@ -63,4 +69,4 @@ Participation in the club does not guarantee admission to external programmes, i
 
 ---
 
-Built by the ACC UENR community. Learn together, build together, and contribute.
+Learn together. Build together. Contribute.
